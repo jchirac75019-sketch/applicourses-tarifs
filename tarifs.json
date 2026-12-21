@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "Tarifs taxi publics utilisés par Appli Courses. Mettre à jour à chaque arrêté.",
+  "fiches": [
+    {
+      "ville": "Paris",
+      "depuis": "2026-02-01",
+      "priseEnCharge": 3.0,
+      "courseMinimum": 8.0,
+      "A": [1.30, 39.55],
+      "B": [1.66, 52.56],
+      "C": [1.76, 43.15],
+      "orlyRiveDroite": 45.0,
+      "orlyRiveGauche": 36.0,
+      "cdgRiveDroite": 56.0,
+      "cdgRiveGauche": 65.0,
+      "approcheImmediate": 4.0,
+      "approcheReservation": 7.0,
+      "source": "g7.fr/tarifs-taxis-paris et service-public.gouv.fr (tarifs au 01/02/2026)"
+    }
+  ]
+}
